@@ -23,8 +23,8 @@ jobs:
           java-version: '17'
 
       - name: Extract project
-        run: unzip -q V2DAN-source.zip -d .
-
+        run: unzip -q -n V2DAN-source.zip -d .
+   
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
         with:
